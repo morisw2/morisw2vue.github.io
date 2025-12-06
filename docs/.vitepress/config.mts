@@ -22,26 +22,12 @@ export default defineConfig({
     nav: [
       { text: 'Home', link: '/' },
       { text: 'Examples', link: '/markdown-examples' },
-      { text: '菜单', link: '/api/' },
+      { text: 'API Examples', link: '/api-examples' },
     {
-      text: '菜单1',
+      text: 'More Articles',
       items: [
-        { text: 'GitHub', link: 'https://github.com/...' },
-        { text: '更新日志', link: '/changelog' }
-      ]
-    },
-    {
-      text: '菜单2',
-      items: [
-        { text: 'GitHub', link: 'https://github.com/...' },
-        { text: '更新日志', link: '/changelog' }
-      ]
-    },
-    {
-      text: '菜单3',
-      items: [
-        { text: 'GitHub', link: 'https://github.com/...' },
-        { text: '更新日志', link: '/changelog' }
+        { text: 'Article 2', link: '/index2' },
+        { text: 'Article 3', link: '/index3' }
       ]
     }
     ],
